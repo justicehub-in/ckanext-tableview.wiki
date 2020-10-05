@@ -1,6 +1,6 @@
 ## Development Configuration
 
-1. Install required Packages
+1. [Install required Packages](https://docs.ckan.org/projects/datapusher/en/latest/development.html)
 
 `sudo apt-get install python-dev python-virtualenv build-essential libxslt1-dev libxml2-dev zlib1g-dev git libffi-dev`
 
@@ -94,7 +94,7 @@ And then:
 sudo cp deployment/datapusher.wsgi /home/ubuntu/ckan/etc/default/
 sudo cp deployment/datapusher_settings.py /home/ubuntu/ckan/etc/default/
 
-sudo cp deployment/datapusher.conf /etc/apache2/sites-enabled/datapusher.conf # or /home/ubuntu/ckan/etc/default/
+sudo cp deployment/datapusher.conf /etc/apache2/sites-enabled/datapusher.conf
 sudo sh -c 'echo "NameVirtualHost *:8800" >> /etc/apache2/ports.conf'
 sudo sh -c 'echo "Listen 8800" >> /etc/apache2/ports.conf'
 sudo a2ensite datapusher
